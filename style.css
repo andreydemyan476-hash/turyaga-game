@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+#loading-screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: url('your-image-path.jpg') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#progress-container {
+    position: absolute;
+    bottom: 20%;
+    width: 80%;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+}
+
+#progress-bar {
+    width: 0;
+    height: 30px;
+    background: #ff6600;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    animation: loading 5s linear forwards; /* анимация */
+}
+
+#percentage {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+@keyframes loading {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 100%;
+    }
+}
